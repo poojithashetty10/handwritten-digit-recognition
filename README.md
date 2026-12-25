@@ -2,6 +2,12 @@
 
 A Python-based Deep Learning project that recognizes handwritten digits (0–9) using the MNIST dataset and a trained neural network.
 
+## 🌐 Live Demo
+
+Try the Handwritten Digit Recognition website here:
+
+[Click here to test the project](PASTE_YOUR_STREAMLIT_LINK_HERE)
+
 ## Features
 - Recognizes handwritten digits from 0 to 9.
 - Trains a model using the MNIST dataset.
