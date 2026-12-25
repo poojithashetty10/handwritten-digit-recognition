@@ -47,5 +47,3 @@ A Python-based Deep Learning project that recognizes handwritten digits (0–9) 
 4. Run predictions:
    `python predict.py`
 
-## Author
-Created as a Machine Learning project using Python and Deep Learning.
