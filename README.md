@@ -6,7 +6,7 @@ A Python-based Deep Learning project that recognizes handwritten digits (0–9) 
 
 Try the Handwritten Digit Recognition website here:
 
-[Click here to test the project](PASTE_YOUR_STREAMLIT_LINK_HERE)
+[Click here to test the project]https://handwritten-digit-recognition-jutugqopycs5jyskzabqrq.streamlit.app/
 
 ## Features
 - Recognizes handwritten digits from 0 to 9.
